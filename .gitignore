@@ -1,0 +1,13 @@
+#ignore env
+.env
+**/.env
+
+#ignore dependencies
+node_modules/
+
+#ignore logs
+.log
+
+#ignore OS/system files
+.DS_Store
+Thumbs.db
