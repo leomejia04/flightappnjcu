@@ -1,7 +1,5 @@
 # FlightApp Schema Alignment
 
-This branch updates the application to match the manager-approved data model.
-
 ## Database setup
 
 1. Connect to your PostgreSQL instance.
